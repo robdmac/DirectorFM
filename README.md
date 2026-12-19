@@ -62,3 +62,6 @@ DirectorFM is free to download and use. Copyright © 2026 Rob Macrae, all rights
 DirectorFM bundles BepInEx and other open-source software under their own licences; their licence texts are in each download's `licenses` folder, and each release's `DirectorFM-third-party-source.zip` has the source of the GPL and LGPL parts.
 
 Football Manager is a trademark of Sports Interactive. DirectorFM is not affiliated with or endorsed by Sports Interactive or SEGA.
+
+## Contributors
+- Netanel Pam
